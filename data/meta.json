@@ -1,1 +1,1 @@
-{"sync_time":"2026-12-23T03:47:22+08:00","record_count":48000,"file_layout":"single","files":["latest.json"],"days":8,"source":"dasheng-api"}
+{"sync_time":"2026-12-23T12:31:06+08:00","record_count":154331,"file_layout":"split","files":["part1.json","part2.json","part3.json"],"days":8,"source":"dasheng-api"}
